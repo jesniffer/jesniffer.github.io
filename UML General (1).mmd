@@ -1,0 +1,24 @@
+classDiagram
+    direction LR
+
+    class Cliente {
+        +int IdCliente
+        +string Nombre
+        +string Apellido
+    }
+
+    class Mascota {
+        +int IdMascota
+        +string Nombre
+        +string Especie
+    }
+
+    class Cita {
+        +int IdCita
+        +int IdCliente_FK
+        +int IdMascota_FK
+        +date Fecha
+    }
+
+    Cliente "1" --o "0..*" Cita : agenda
+    Mascota "1" --o "0..*" Cita : asiste

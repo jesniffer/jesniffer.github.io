@@ -1,0 +1,60 @@
+header {
+    background-color: #7bd596 !important; 
+    border-bottom: 5px solid #51890c;
+}
+
+body {
+    background-color: rgb(153, 203, 103) !important;
+}
+
+/* Título principal */
+h1 {
+    color: #063e0f !important;
+    font-weight: bold;
+}
+
+/* Color de los enlaces del menú */
+.nav-link {
+    color: #ffffff !important; 
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    color: hsl(182, 51%, 72%) !important;
+}
+
+/* Título del formulario */
+legend.text-primary {
+    color: #04290a !important; 
+    font-weight: bold;
+}
+
+
+/* Etiquetas del formulario */
+.form-label {
+    display: block;
+    margin-left: 5px;
+    font-weight: bold;
+}
+
+/* Estilo personalizado para tu botón */
+.submit-button {
+    background-color: #51890c; /* Verde oscuro */
+    color: white;
+    padding: 10px 50px;
+    border-radius: 15px;
+    border: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+/* Efecto al pasar el mouse */
+.submit-button:hover {
+    background-color: rgb(178, 245, 255) !important;
+    color: #0f9e27;
+}
+
+/* Inputs */
+.form-control {
+    border: 1px solid olive;
+}
